@@ -6,13 +6,13 @@ It is critical that every teammate meets individual commitments & deadlines,
 and attend every team meeting.
 
 But, we all have a lot of distractions in our lives so these can be easy to
-forget. Creating calender events helps, but these can be supplemented by
+forget. Creating calender events helps, but supplement them by
 setting a reminder in your Discord team channel.
   
 In your Discord team channel you can use the `/reminder` command to set
 reminders for your team or just yourself.
 
-Here is an example of how to set a reminder for only yourself:
+Here is an example of how to set a reminder that only you can see:
 
 ```discord
 /reminder create time:1m note:Create PR for landing page task ephemeral:Yes
@@ -20,7 +20,7 @@ Here is an example of how to set a reminder for only yourself:
 
 <img src="../assets/Reminder_individual_notification.png" alt="" width="800"/>
 
-And, here is another example showing how to set one for the team:
+And, here is another example showing how to set one visible to the entire team:
 
 ```discord
 /reminder create time:1m note:Weekly Sprint Planning meeting
@@ -29,7 +29,7 @@ And, here is another example showing how to set one for the team:
 <img src="../assets/Reminder_team_notification.png" alt="" width="800"/>
 
 
-Use this command to get help on this and other `/reminder` options:
+If you need help, use this command to display `/reminder` options:
 
 ```discord
 /reminder help
