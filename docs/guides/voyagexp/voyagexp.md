@@ -193,6 +193,7 @@ industry experts and thought leaders.
 ### Tips for all teammates ✏️
 
 [How do I make a voice channel for my team?](../voyage/topics/tips_voice_channel.md)</br>
+[How do I set reminders for my team?](../voyage/topics/tips_reminders.md)</br>
 [What should I do if I don't have access to my team repo?](../voyage/topics/tips_repo_access.md)</br>
 [How can I share Daily Standup status in my Team Channel?](../voyage/topics/tips_standup_cmd.md)</br>
 [How can I “pin” messages to my Team Channel?](../voyage/topics/tips_pin_messages.md)</br>
