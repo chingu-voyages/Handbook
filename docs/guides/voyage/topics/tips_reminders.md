@@ -1,12 +1,12 @@
-# How do I reminders for my team❓
+# How do I set reminders for my team❓
 ![Voyage topic banner](../assets/horizontal-paint-splash-green.jpg)
 
 Meetings and deadlines are an important part of teamwork in any project.
 It is critical that every teammate meets individual commitments & deadlines,
-and attend every team meeting.
+and attends every team meeting.
 
 But, we all have a lot of distractions in our lives so these can be easy to
-forget. Creating calender events helps, but supplement them by
+forget. Creating calendar events helps, but supplement them by
 setting a reminder in your Discord team channel.
   
 In your Discord team channel you can use the `/reminder` command to set
