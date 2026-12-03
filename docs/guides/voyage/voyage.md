@@ -41,7 +41,7 @@ management.
 | **Weekly Checkin due every...** | Monday | Monday | Mondays | Mondays | Mondays | Mondays |
 | **Voyage ends & projects due** | Oct 18 | Dec 20 | Feb 28 | May 30 | Sep 5 | Dec 5 |
 | **Demo Day presentations due** | Oct 19 | Dec 21 | Mar 1 | May 31 | Sep 6 | Dec 6 |
-| **Demo Day** | Oct 21 | Dec 23 | Mar 3 | Jun 2 | Sep 1 | Dec 8 |
+| **Demo Day** | Oct 21 | Dec 23 | Mar 3 | Jun 2 | Sep 1 | Dec 9 |
 | **Completion Certificates issued** | Oct 28 | Dec 30 | Mar 10 | Jun 9 | Sep 15 | Dec 15 |
 | **Showcase article available** | Oct 28 | Dec 30 | Mar 10 | Jun 9 | Sep 15 | Dec 15 |
 | **Duration** | 7 Weeks | 7 Weeks | 7 Weeks | 7 Weeks | 7 Weeks | 7 Weeks |
