@@ -513,9 +513,22 @@ flowchart TB
 ```
 All team members should review the [criteria for successfully completing a Voyage](./topics/voyage_success_criteria.md).
 
-Only one Voyage Project form is required per team and any teammate may submit it. This is separate from Final Project Presentation, which is only applicable to Scrum Masters and Product Owners. More information is shared in the [Agile Leaders channel on Discord](https://discord.com/channels/330284646283608064/682217749967142991).
+Only one Voyage Project form is required per team and any teammate may submit it. This is separate from Final Project Presentation, which is only applicable to Scrum Masters and Product Owners. 
 
-The Product Owner or Scrum Master on a team is required to submit the Final Project Presentation for our Demo Day celebration following the end of each Voyage. This is required for PO's and SM's to be eligible for a Voyage Certificate.
+If your application requires authentication, provide a guest username and password for testing, or include a no-login option so reviewers can access and test the application without creating an account.
+
+More information is shared in the [Agile Leaders channel on Discord](https://discord.com/channels/330284646283608064/682217749967142991).
+
+The Product Owner or Scrum Master on a team is required to submit the Final Project Presentation for our Demo Day celebration following the end of each Voyage. This is required for PO's and SM's to be eligible for a Voyage Certificate. Your
+presentation should be no more than 5 minutes long and it should highlight the following:
+
+* Your process — how you approached the problem and executed your solution
+* Team collaboration — how you worked together, made decisions, and stayed aligned
+* Challenges & learnings — what didn’t go as planned and how you overcame it
+* Wins & impact — what you’re most proud of
+
+Following your presentation you will have 2 minutes to demonstrate your finished
+product.
 
 Chingu's Agile Leadership team will post information about our Demo Day event, including its schedule and location, in Discord during Sprint 6.
 
